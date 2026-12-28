@@ -1,0 +1,16 @@
+order_id,order_date,product,price,qty,city,customer_email,error_reason
+1001,2026-12-01,  laptop bag  ,₹1,200,2,  chennai  ,invalid email
+1003,03-12-2026,keyboard,850,abc,coimbatore,raj@gmail.com,invalid qty
+1004,2026-12-04,,₹2,500,1,Salem,empty product; invalid email
+1005,invalid-date,monitor,12000,1,trichy,meena@gmail.com,invalid order_date
+1006,2026-12-06,usb cable,-150,3,  madurai ,siva@outlook.com,non-positive price
+1007,2026-12-07,headset,abc,2,chennai,divya@gmail.com,invalid price
+1008,2026-12-08,power bank,1500,0,COIMBATORE,vijay@gmail.com,non-positive qty
+1009,2026-12-09,charger,,2,Erode,anitha@gmail.com,invalid price
+,2026-12-10,stand,600,1,Vellore,kumar@gmail.com,invalid order_id
+1012,2026-12-12,webcam,2100,-2,tirunelveli,deepa@gmail.com,non-positive qty
+1013,2026-12-13,pen drive,400,4,,mani@gmail.com,empty city
+1014,2026-12-14,hdmi cable,350,2,thanjavur,,invalid email
+1016,2026-13-01,adapter,550,1,Madurai,naveen@gmail.com,invalid order_date
+1017,2026-12-17,mouse pad,150,5,trichy,ravi@gmail,invalid email
+1019,2026-12-19,external hdd,5200,1.5,Coimbatore,suresh@gmail.com,invalid qty

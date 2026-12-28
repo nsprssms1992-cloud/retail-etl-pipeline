@@ -1,0 +1,6 @@
+order_id,order_date,product,price,qty,city,customer_email
+1002,2026-12-02,Wireless Mouse,450.50,1,Madurai,priya.k@yahoo.com
+1001,2026-12-01,Laptop Bag,1200.00,2,Chennai,arun@gmail.com
+1011,2026-12-11,Speaker,3200.00,1,Chennai,balu@gmail.com
+1015,2026-12-15,Router,2800.00,1,Salem,selvi@gmail.com
+1018,2026-12-18,Ssd 512Gb,4500.00,1,Chennai,lakshmi@gmail.com
